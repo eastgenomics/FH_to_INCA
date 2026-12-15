@@ -21,7 +21,7 @@ class_pattern = re.compile(
 )
 
 date_pattern = re.compile(
-    r'TL\s*(\d{1,2}/\d{1,2}/\d{2,4})',
+    r'\s*(\d{1,2}/\d{1,2}/\d{2,4})',
     re.IGNORECASE
 )
 
